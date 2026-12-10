@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the evaluated software version, the source datasets, and the original baseline methods."
+title: "EEG MDD Bench"
+type: software
+version: 0.2.0
+license: MIT
+repository-code: "https://github.com/LYURJ/eeg-mdd-bench"
+authors:
+  - name: EEG MDD Bench contributors

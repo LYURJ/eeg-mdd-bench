@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eeg-mdd-bench"
+version = "0.2.0"
+description = "Subject-independent resting EEG baselines for major depressive disorder"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.25,<3", "scipy>=1.11,<2", "scikit-learn>=1.4,<1.8",
+  "torch>=2.4,<3", "pyriemann>=0.7,<0.11", "mne>=1.6,<2", "openpyxl>=3.1,<4"
+]
+
+[project.scripts]
+eeg-mdd-bench = "eeg_mdd_bench.cli:main"
+
+[project.urls]
+Repository = "https://github.com/LYURJ/eeg-mdd-bench"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+include = ["eeg_mdd_bench*"]
